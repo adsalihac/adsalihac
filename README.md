@@ -126,11 +126,15 @@ REST APIs • GraphQL • React Query • Axios
 
 ## Connect With Me
 
+Portfolio : https://adsalihac.dev
+<br/>
+LinkedIn: https://linkedin.com/in/adsalihac  
+Youtube : https://www.youtube.com/@adsalihac
+<br/>
 Product Hunt : https://www.producthunt.com/@adsalihac
 <br/>
-Website: https://adsalihac.dev  
-LinkedIn: https://linkedin.com/in/adsalihac  
-Twitter/X: @adsalihac  
+X: https://x.com/adsalihac
+<br/>
 Medium : https://medium.com/@adsalihac
 <br/>
 React Native WhatsApp Channel : https://whatsapp.com/channel/0029Va4ltHlIXnllm4BEaq1P
