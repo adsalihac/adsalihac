@@ -100,6 +100,8 @@ REST APIs • GraphQL • React Query • Axios
 
 **Apps**
 <br/>
+[moodlo](https://moodlo.adsalihac.dev) - For generate stickers and download stickers pack for social media
+<br/>
 [readme.gen](https://readme-gen-git.vercel.app) — For generate github Readme
 <br/>
 [malayalam-lang](https://malayalam-lang-playground.vercel.app) — Malayalam Programing Language
