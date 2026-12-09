@@ -100,6 +100,8 @@ REST APIs • GraphQL • React Query • Axios
 
 **Apps**
 <br/>
+[padippura](https://padippura.adsalihac.dev) - Video class room for kerala syllabus
+<br/>
 [moodlo](https://moodlo.adsalihac.dev) - For generate stickers and download stickers pack for social media
 <br/>
 [readme.gen](https://readme-gen-git.vercel.app) — For generate github Readme
@@ -123,6 +125,7 @@ REST APIs • GraphQL • React Query • Axios
 <br/>
 [town-rise](http://townrise.adsalihac.dev/) - Build your own town
 <br/>
+[orbit-squad-shooter](https://orbit-squad.adsalihac.dev/) - Grow your squad and Blast the goo.
 
 ---
 
