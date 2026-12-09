@@ -123,9 +123,9 @@ REST APIs • GraphQL • React Query • Axios
 
 **Games**
 <br/>
-[town-rise](http://townrise.adsalihac.dev/) - Build your own town
-<br/>
 [orbit-squad-shooter](https://orbit-squad.adsalihac.dev/) - Grow your squad and Blast the goo.
+<br/>
+[town-rise](http://townrise.adsalihac.dev/) - Build your own town
 
 ---
 
