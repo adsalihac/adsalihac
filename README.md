@@ -93,24 +93,14 @@ REST APIs • GraphQL • React Query • Axios
 <br/>
 [setup-stack](https://setupstack.vercel.app) - Generate clean setup guides for your development stack, operating system, and tools.
 <br/>
-[package-intelligence](https://package-intelligence.vercel.app) - Check your app package health and maintenance support.
-<br/>
 [api-witness](https://api-witness.vercel.app) - Record real API traffic from React Native and Expo apps, detect failures, track response changes, and generate developer-ready reports automatically.
 
 
 **Apps**
 <br/>
-[padippura](https://padippura.adsalihac.dev) - Video class room for kerala syllabus
-<br/>
-[moodlo](https://moodlo.adsalihac.dev) - For generate stickers and download stickers pack for social media
-<br/>
 [readme.gen](https://readme-gen-git.vercel.app) — For generate github Readme
 <br/>
 [malayalam-lang](https://malayalam-lang-playground.vercel.app) — Malayalam Programing Language
-<br/>
-[availify](https://availify-livid.vercel.app/) - For Instantly check your app name across App Store, Play Store, Domains .etc
-<br/>
-[vibe-score](https://vibescore.adsalihac.dev) - For Vibe codebase analytics and get report.
 <br/>
 [ship-or-skip](https://ship-or-skip-two.vercel.app) - Get an objective evaluation of your startup idea before investing months into development. 
 <br/>
@@ -123,8 +113,6 @@ REST APIs • GraphQL • React Query • Axios
 
 **Games**
 <br/>
-[orbit-squad-shooter](https://orbit-squad.adsalihac.dev/) - Grow your squad and Blast the goo.
-<br/>
 [town-rise](http://townrise.adsalihac.dev/) - Build your own town
 
 ---
@@ -132,17 +120,6 @@ REST APIs • GraphQL • React Query • Axios
 ## Connect With Me
 
 Portfolio : https://adsalihac.dev
-<br/>
-LinkedIn: https://linkedin.com/in/adsalihac  
-Youtube : https://www.youtube.com/@adsalihac
-<br/>
-Product Hunt : https://www.producthunt.com/@adsalihac
-<br/>
-X: https://x.com/adsalihac
-<br/>
-Medium : https://medium.com/@adsalihac
-<br/>
-React Native WhatsApp Channel : https://whatsapp.com/channel/0029Va4ltHlIXnllm4BEaq1P
 
 ---
 
