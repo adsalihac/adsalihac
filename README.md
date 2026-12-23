@@ -100,8 +100,6 @@ REST APIs • GraphQL • React Query • Axios
 <br/>
 [readme.gen](https://readme-gen-git.vercel.app) — For generate github Readme
 <br/>
-[malayalam-lang](https://malayalam-lang-playground.vercel.app) — Malayalam Programing Language
-<br/>
 [ship-or-skip](https://ship-or-skip-two.vercel.app) - Get an objective evaluation of your startup idea before investing months into development. 
 <br/>
 [launch-guard](https://launch-guard-nine.vercel.app/) - Get an instant App Store and Google Play review risk assessment before you submit.
